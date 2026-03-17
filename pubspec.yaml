@@ -1,0 +1,56 @@
+name: my_clean_app
+description: "A minimal clean architecture Flutter starter using MVVM + GetIt + GoRouter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ── Networking ──────────────────────────────────────────
+  dio: ^5.7.0
+
+  # ── Dependency Injection ────────────────────────────────
+  get_it: ^8.0.3
+
+  # ── State Management ────────────────────────────────────
+  provider: ^6.1.2
+
+  # ── Navigation ──────────────────────────────────────────
+  go_router: ^14.0.0
+
+  # ── Localization ────────────────────────────────────────
+  intl: any
+
+  # ── Utilities ───────────────────────────────────────────
+  equatable: ^2.0.5          # For value equality on entities
+  shared_preferences: ^2.2.3 # Local key-value storage
+  flutter_secure_storage: ^9.2.2 # Secure token storage
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.0
+  flutter_gen: ^5.3.2        # Asset code generation
+
+flutter:
+  generate: true             # Required for l10n code generation
+  uses-material-design: true
+
+  assets:
+    - .env                   # If using flutter_dotenv
+
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
